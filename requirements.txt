@@ -1,0 +1,24 @@
+# EDU Pipeline — Python Dependencies
+# Install: pip install -r requirements.txt
+
+# ── Image processing ─────────────────────────────────────────────────────────
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+
+# ── HTTP (all API calls go through OpenRouter) ────────────────────────────────
+requests>=2.31.0
+
+# ── Embeddings (sentence-transformers for graph embedding scores) ─────────────
+sentence-transformers>=2.6.0
+torch>=2.0.0                    # required by sentence-transformers
+
+# ── Progress bar ─────────────────────────────────────────────────────────────
+tqdm>=4.65.0
+    
+# ── REMOVED: google-genai (Gemini now via OpenRouter) ────────────────────────
+# ── REMOVED: HuggingFace transformers (VLMs now via OpenRouter) ──────────────
+# ── REMOVED: groq (judge now via OpenRouter) ─────────────────────────────────
+
+# NOTE: All VLM models and judge models are accessed through OpenRouter.
+# Set your key: export OPENROUTER_API_KEY=sk-or-...
